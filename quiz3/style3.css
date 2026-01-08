@@ -1,0 +1,178 @@
+body {
+    background-color: slategray;
+    grid-template-rows: auto 2fr;
+    display: grid;
+    grid-template-areas:
+        "nav"
+        "section";
+    min-height: min-content;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    grid-area: nav;
+    background-color: orange;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-style: ridge;
+    border-color: black;
+    border-width: 5px;
+}
+
+nav p {
+    position: relative;
+    right: 43%;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+#quizzes {
+    display: flex;
+    justify-content: space-between;
+    width: 200px;
+    font-size: 20px;
+}
+
+#quizzes a {
+    text-decoration: none;
+    color: black;
+    font-weight: 800;
+}
+
+#practice-quiz {
+    grid-area: section;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.quiz-box,
+.quiz-box2,
+.quiz-box3, p {
+    position: relative;
+    font-size: 20px;
+    font-weight: 800;
+    height: 10px;
+}
+
+
+.quiz-box {
+    background-color: lightgray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align:center;
+    width:410px;
+    height: 540px;
+    border-style: ridge;
+    border-color: black;
+    padding: 10px;
+}
+
+
+
+.quiz-box2 {
+    background-color: lightgray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 450px;
+    height: 540px;
+    border-style: ridge;
+    border-color: black;
+    padding: 10px;
+    position: absolute;
+}
+
+.quiz-box3 {
+    background-color: lightgray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align:center;
+    width:410px;
+    height: 540px;
+    border-style: ridge;
+    border-color: black;
+    padding: 10px;
+    position: absolute;
+}
+
+.quiz-box-score {
+    background-color: lightgray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 450px;
+    height: 540px;
+    border-style: ridge;
+    border-color: black;
+    padding: 10px;
+    position: absolute;
+}
+
+.answear1,
+.answear2,
+.answear3,
+.answear4,
+.answear5 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: orange;
+    width: 370px;
+    height: 40px;
+    margin: 10px;
+    padding: 5px;
+    border-color: black;
+    border-style: solid;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    width: 370px;
+    position: absolute;
+    bottom: 35%;
+}
+
+#back {
+    width: 100px;
+    height: 25px;
+    background-color: black;
+    color: orange;
+}
+
+#next {
+    width: 100px;
+    height: 25px;
+    background-color: black;
+    color: orange;
+}
+
+.page1 {
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: column;
+}
+
+.page2 {
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: column;
+    /* display: none; */
+}
+
+.page3 {
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: column;
+    /* display: none; */
+}
